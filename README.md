@@ -49,22 +49,8 @@ Currently based in **Tampere, Finland** 🇫🇮, studying **Bachelor of Enginee
 
 ## Languages
 
-<table width="100%">
-  <tr>
-    <td align="center" valign="middle" width="33%">
-      <b>🇱🇰 Sinhala</b><br><br>
-      <img src="https://img.shields.io/badge/-%20-2ea043?style=flat-square" width="200" height="10" alt="Native · C2"><br>
-      <sub><b>Native · C2</b></sub>
-    </td>
-    <td align="center" valign="middle" width="33%">
-      <b>🇬🇧 English</b><br><br>
-      <img src="https://img.shields.io/badge/-%20-2ea043?style=flat-square" width="166" height="10" alt="C1"><img src="https://img.shields.io/badge/-%20-30363d?style=flat-square" width="34" height="10" alt=""><br>
-      <sub><b>C1</b></sub>
-    </td>
-    <td align="center" valign="middle" width="33%">
-      <b>🇫🇮 Finnish</b><br><br>
-      <img src="https://img.shields.io/badge/-%20-2ea043?style=flat-square" width="33" height="10" alt="A1"><img src="https://img.shields.io/badge/-%20-30363d?style=flat-square" width="167" height="10" alt=""><br>
-      <sub><b>A1</b></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/lang/sinhala.svg" width="300" alt="Sinhala · Native · C2">&nbsp;
+  <img src="assets/lang/english.svg" width="300" alt="English · Bilingual · C1">&nbsp;
+  <img src="assets/lang/finnish.svg" width="300" alt="Finnish · Basic · A1">
+</p>
