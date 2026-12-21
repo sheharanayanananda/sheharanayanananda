@@ -50,7 +50,7 @@ Currently based in **Tampere, Finland** 🇫🇮, studying **Bachelor of Enginee
 ## Languages
 
 <p align="center">
-  <img src="assets/lang/sinhala.svg" width="300" alt="Sinhala · Native · C2">&nbsp;
-  <img src="assets/lang/english.svg" width="300" alt="English · Bilingual · C1">&nbsp;
-  <img src="assets/lang/finnish.svg" width="300" alt="Finnish · Basic · A1">
+  <img src="assets/lang/sinhala.svg" width="32%" alt="Sinhala · Native · C2">&nbsp;
+  <img src="assets/lang/english.svg" width="32%" alt="English · Bilingual · C1">&nbsp;
+  <img src="assets/lang/finnish.svg" width="32%" alt="Finnish · Basic · A1">
 </p>
