@@ -25,7 +25,7 @@
 
 I'm a Software Engineer with 4+ years of experience shipping mobile and web products for clients in the Netherlands and the USA, with 4 client products delivered to production. My work includes a real-time platform serving thousands of concurrent users (WebSockets, PostgreSQL, Redis, AWS, Stripe) and a multi-store Laravel platform syncing 6+ WooCommerce stores and 50,000+ products. I build with Flutter, Swift/SwiftUI, Laravel, and Next.js, and care about clean architecture, stable releases, and automation.
 
-Outside of work, I research **AI Engineering** and **Philosophy & Design Engineering** as a hobby.
+Outside of work, I research **AI Engineering** and **Human Interactions & Design Philosophy** as a hobby.
 
 Currently based in **Tampere, Finland** 🇫🇮, studying **Bachelor of Engineering in Software Engineering at TAMK** (240 ECTS) while working as a Freelance Software Engineer for international clients. **Open To Work** for select contracts and collaborations.
 
