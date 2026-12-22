@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="30" viewBox="0 0 102 30">
+  <rect x="0.5" y="0.5" width="101" height="29" rx="6" fill="#161B22" stroke="#30363D"/>
+  <g transform="translate(11, 8) scale(0.583)" fill="none" stroke="#D97757" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></g>
+  <text x="61.0" y="19" text-anchor="middle"
+        font-family="'AnthropicMono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="11" font-weight="700" letter-spacing="1.2" fill="#FAF9F6">LINKEDIN</text>
+</svg>
